@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0F0A1F;
+  --color-primary: #6A00FF;
+  --color-primary-light: #A100FF;
+  --color-accent: #FF4D9D;
+  --color-blue-accent: #4CC9F0;
+  --color-text-gray: #CFCFCF;
+
+  --font-sans: "Inter", "Poppins", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-white font-sans;
+  }
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-linear-to-r from-[#6A00FF] via-[#A100FF] to-[#FF4D9D];
+}
+
+.bg-gradient-primary {
+  @apply bg-linear-to-r from-[#6A00FF] via-[#A100FF] to-[#FF4D9D];
+}
+
+.glow-purple {
+  box-shadow: 0 0 50px rgba(106, 0, 255, 0.3);
+}
+
+.glow-pink {
+  box-shadow: 0 0 50px rgba(255, 77, 157, 0.3);
+}
+
+/* Grid background */
+.grid-bg {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
